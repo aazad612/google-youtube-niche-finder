@@ -1,0 +1,34 @@
+keyword: "9 16 video"
+
+global:
+  mode: related
+  geo: "US"
+  timeframe: "today 12-m"
+  category: 0
+  language: "en-US"
+  timezone: 360
+
+# "related" defaults
+related:
+  geo: "US"
+  category: 0
+  timeframe: "today 12-m"
+  gprop: ""          # empty = normal Google web search
+  limit: 20
+  region_resolution: "REGION"   # COUNTRY | REGION | CITY | DMA
+
+# "today" defaults
+today:
+  geo: "US"
+
+# "top-charts" defaults
+top_charts:
+  year: 2024
+  geo: "GLOBAL"
+  limit: 20
+
+# Other defaults
+backoff_factor: 0.5
+sleep: 1.0
+output_folder: "./output"
+limit: 20
